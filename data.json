@@ -2836,7 +2836,7 @@
       "dtDisplay": "Aug 1\u20132, 2026",
       "vcId": "00090275",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       },
@@ -2885,7 +2885,7 @@
       "dtDisplay": "Aug 22\u201323, 2026",
       "vcId": "00091588",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       }
@@ -2922,7 +2922,7 @@
       "dtDisplay": "Aug 24, 2026",
       "vcId": "00099800",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       }
@@ -2959,7 +2959,7 @@
       "dtDisplay": "Sep 5\u20136, 2026",
       "vcId": "00095364",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       }
@@ -2996,7 +2996,7 @@
       "dtDisplay": "Sep 11\u201312, 2026",
       "vcId": "00101753",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       }
@@ -3073,7 +3073,7 @@
       "dtDisplay": "Sep 25\u201327, 2026",
       "vcId": "00099107",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       },
@@ -3114,7 +3114,7 @@
       "dtDisplay": "Sep 28, 2026",
       "vcId": "00103454",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       }
@@ -3153,7 +3153,7 @@
       "dtDisplay": "Oct 2\u20134, 2026",
       "vcId": "00091019",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       }
@@ -3199,7 +3199,7 @@
       "dtDisplay": "Oct 10, 2026",
       "vcId": "00100836",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       }
@@ -3238,7 +3238,7 @@
       "dtDisplay": "Oct 16\u201318, 2026",
       "vcId": "00092025",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": []
       }
@@ -3275,7 +3275,7 @@
       "dtDisplay": "Oct 19, 2026",
       "vcId": "00103798",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "none yet",
         "need": []
       }
@@ -3314,7 +3314,7 @@
       "dtDisplay": "Nov 7\u20138, 2026",
       "vcId": "00097558",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
         "need": [
           "cash"
@@ -3357,8 +3357,45 @@
       "dtDisplay": "Nov 13\u201314, 2026",
       "vcId": "00094017",
       "auto": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-12-01",
         "charges": "posted",
+        "need": []
+      }
+    },
+    {
+      "name": "North Scottsdale Service & Sales Event",
+      "loc": "",
+      "camp": "CIII",
+      "eventType": "Service Event",
+      "eventTypeSet": true,
+      "notWorked": false,
+      "cpo": 3946.25,
+      "shifts": 1,
+      "ord": 5,
+      "comm": 1776,
+      "booth": 0,
+      "hotel": 0,
+      "gas": 0,
+      "food": 0,
+      "tolls": 0,
+      "other": 0,
+      "manualCharges": [],
+      "cashOrders": 0,
+      "cashRevenue": 0,
+      "svcCPO": 0,
+      "svcOrd": 0,
+      "rorOutCPO": [],
+      "rorOutOrd": 0,
+      "rorOutComm": 0,
+      "totalExp": 0,
+      "net": 1776,
+      "dt": "2026-11-24",
+      "dtEnd": "",
+      "dtDisplay": "Nov 24, 2026",
+      "vcId": "00104547",
+      "auto": {
+        "asOf": "2026-12-01",
+        "charges": "none yet",
         "need": []
       }
     }
