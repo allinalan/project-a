@@ -1,19 +1,19 @@
 {
  "about": "Cancels/returns by the week the orders were sold (week start). weeks: each order that lost money since it was entered. weekNotes: alreadyOut = the part that came out before the week was recorded, unmatched = money that left with no matching order, unmatchedLabel = the explanation Alan gave for that money (shown in place of \"not matched\"). data.json weekly CPO is never changed; the HUB Year tab shows these beside the week. Written by csp-autopilot review_returns.js.",
  "version": 2,
- "updatedAt": "2026-11-01T17:30:05.309Z",
+ "updatedAt": "2026-12-01T17:30:05.074Z",
  "reviewedWindow": {
-  "start": "2026-06-30",
-  "end": "2026-10-31"
+  "start": "2026-07-28",
+  "end": "2026-11-30"
  },
  "lock": {
   "cipher": "AES-256-GCM",
   "kdf": "PBKDF2-SHA256",
   "iterations": 210000,
-  "salt": "chYWS7PY6oJHk81whPIEKg==",
+  "salt": "m5CUKXv/m2Owi8on0Y8G3w==",
   "check": {
-   "iv": "MG8IwZtxG+rZOX2a",
-   "ct": "BZd97kjpYh1t6hNDfvF8kd+aEWT1VORoGFHnpw=="
+   "iv": "4YhWCn2ECIBX89vb",
+   "ct": "nH6fx/RPVqOrG/2l38NR6Uaxx37jYOC9xnL5Bw=="
   }
  },
  "weeks": {
@@ -26,8 +26,8 @@
     "orderDate": "2026-01-11",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "a+/5YBZlX/8TbjRC",
-     "ct": "UnM8WFO3im8C1+mb/iLHpfVjLYbuxNZAhBG0yXVS18BGN7zFsLcJles5ZDBqnGIS0v6QgfjeZGv+TCO/8aoekw=="
+     "iv": "wW9yiDLzqxKq52rq",
+     "ct": "oKF8+e8DfZ/2wqdylb7hgPcnbOSUbCtZlK8+X4G2j0uQpIgRGRut4UT2jnMhblHElbTBxdHVYCtAwiLMB9cQwg=="
     }
    },
    {
@@ -38,8 +38,8 @@
     "orderDate": "2026-01-10",
     "kind": "partial return",
     "secret": {
-     "iv": "xa9+KvAmVK5CNhUv",
-     "ct": "sYS8aFOOdfZBsEADEiu2wEQ41Z9SA7koR5WvcYZ6bQnv9ZRUVTJufINe11kF1Mn3o1JuzJIHjerb07yoo+TAkWmM"
+     "iv": "PD3IbgUCy4AOdtb6",
+     "ct": "QIuXCoQ5BtiBOfEJ2nzJbwWRVVlpk4P3+60zyP7aBaL9rldwCQjE7xOuQ1h/R66yjh6yrnzdANHs1N6e1q4glLO7"
     }
    }
   ],
@@ -52,8 +52,8 @@
     "orderDate": "2026-01-30",
     "kind": "partial return",
     "secret": {
-     "iv": "5869SG54DSFj1u/5",
-     "ct": "S991wh/SOcOS5iISfDC2xcwXW3hGYxSd2tnSk8Gmw/jXikS0sTHdAyX9GN4QWq6259KrEXah1XykOv6yoR0fd9UBaw=="
+     "iv": "gmnX0TeUvrT/T2I3",
+     "ct": "Go/tNzJ18XVy2ZpV/RMsxMZ3QzzC9wtfoxrwXn8kYfajmiz4pzwCJGPHp9qoAAEOCNrZ7aNiztVKd9C5kD6ALwtPaw=="
     }
    },
    {
@@ -64,8 +64,8 @@
     "orderDate": "2026-02-02",
     "kind": "partial return",
     "secret": {
-     "iv": "2W7ZmVSZVxQAf/uU",
-     "ct": "AytFzQ4/Dop9B41EkmIvoNksnuuCk/1lWR0oOX07Xc95UBBZ6733zzikxBVnFn/IhP9+qfHJbpv64d1Vuk/miSnjjulIUg=="
+     "iv": "jsi7/Tt7QLl/CD48",
+     "ct": "8DeddZcc8+mC1XwpX16zfLqnXlWjmOnYh++4xOkpD+K0JnlPc+ewt0mICB1WNNwQzBOHi8hS61jAnSXQnBW6O2U7kifISQ=="
     }
    },
    {
@@ -76,8 +76,8 @@
     "orderDate": "2026-01-30",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "dAg+vxFIp/HC7xU0",
-     "ct": "mfAPRThN2FcxKgcYOeLfJ2jQdHQufgIdh5UJIDSOP77cB+LeTs4NA+Ja5r3WuXoz7nsjW+k6yum5mAsz6U7e5X8="
+     "iv": "UhbcTUFQSw4vQUhg",
+     "ct": "R0HXawnYwzK7WxCzQa/xiJdROglVqIwcISBaUEYsyMbySvSBYakQKjT6hMs+oJgHktCF6VGlqGhCYmATlPwPNJY="
     }
    }
   ],
@@ -90,8 +90,8 @@
     "orderDate": "2026-02-21",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "dkuRHuu3xPl8M/Ho",
-     "ct": "URcrwfUc9A6mvkOUaVbwyuQgtqHHMusZlpAxJeX2h9D6T6uvKk0E1jptnL6AX4carSw00YcolTsP"
+     "iv": "Al46Q7bYMI2Ak5PV",
+     "ct": "2b2+9MVeQTfuV7qP9tXHNQD7pJ//zDHC14boMHW7B1MCFtoLmeCgCfxCpnQuy+Pr+Tp9iKt9ZdKN"
     }
    },
    {
@@ -102,8 +102,8 @@
     "orderDate": "2026-02-20",
     "kind": "partial return",
     "secret": {
-     "iv": "apJl3EMawWP3rP9M",
-     "ct": "P9+CZ1iLz+T+qYafr49mYTWRKyixyBBVuylEA+/x3xVBTZWBPZdG6s4zkDx4+8z8W3izHaTkkV0WeiQdKGVabjNFEFrM"
+     "iv": "MwL+MNxZHam98nZy",
+     "ct": "Qkkk/Kl7zXk3U1BC4dJ9FheCaIvTi2l9C4vsUhHfjJ45p4i6xf4ESa29ASrqwLT4Hwzg/k4m6d4g4mM3e411svlb4GiG"
     }
    }
   ],
@@ -116,8 +116,8 @@
     "orderDate": "2026-03-02",
     "kind": "partial return",
     "secret": {
-     "iv": "yediTe/K+2dtKPfc",
-     "ct": "cCA46I/xK3DYA4C7X8Bve/TjsWrwRcE8JaQl8TwWQrzSHM+5eJIrbm/hBd94fvyy7C+6nnHATmgv2CUwJKrTethCcIUy"
+     "iv": "/JIj0yiiDATKtTzl",
+     "ct": "1bR1zz6UiDF7qQFW0G7WrhyPYYaK0ZX/eHzxamIc9I8zfU0chEeaNEeL8fAgHShI+iF96axPAZq+OZdUNyXLlceupm9K"
     }
    }
   ],
@@ -130,8 +130,8 @@
     "orderDate": "2026-03-09",
     "kind": "partial return",
     "secret": {
-     "iv": "SkQ2416+2LkHSojY",
-     "ct": "EKU8OiqtzGIJsjk7UTuCeo4Qleb8rUOBtjx/BQYC8RrjHIbGIpjy2uyBzNSHoR6f1rT7iImR9Px7"
+     "iv": "EV94OC1iy5HiaSnS",
+     "ct": "+VRtMJJnTqQslNCpnmsqEsCjx3ne9vWd5bINyDFWdRRWL71jy/KdPBnFIvrzWyAJIKyVMtPvQ3k4"
     }
    }
   ],
@@ -144,8 +144,8 @@
     "orderDate": "2026-04-25",
     "kind": "partial return",
     "secret": {
-     "iv": "LghaVANpbeBA6iq8",
-     "ct": "QNBpM8licQzZFDcIW0hBzoVhMycZu2rhEztiopzdXCxNh4OR66PuoB2d3ShYwkHdMKJP71KZhDy3zGuwe8/Y"
+     "iv": "6e9xq76ZgBSh9954",
+     "ct": "x/eQKmT39GslyhLJnrO4XxZY17mRkJEi1kUkfOAhOx2rG3EKa3Ts37hpC2tK2jHn7nMWA96sjuGocZwP2DK8"
     }
    },
    {
@@ -156,8 +156,8 @@
     "orderDate": "2026-04-25",
     "kind": "partial return",
     "secret": {
-     "iv": "UbTrGgPR5Q7iPkgw",
-     "ct": "ATKW6BJOm8FY8aDn8zbWNY9deElrbuAyx6+IsqROpgKwBCKRKP99seE+sXsNvQ+FwOIvnYyPy02Qz5sTR6H8L52PTA=="
+     "iv": "g5bYFBEO1dcY5/cx",
+     "ct": "SodEHJ7CB+SqS1mrOU8HmZDmDxjdjXUnhn3WvjQpnfGmeFKsfY+ssdoU1s2vsz4BAv4e/lEbKP99IIkSeofKLqz2ZA=="
     }
    },
    {
@@ -168,8 +168,8 @@
     "orderDate": "2026-04-27",
     "kind": "partial return",
     "secret": {
-     "iv": "tgbhqHhwCnzSzB5E",
-     "ct": "0eIir3DklqdEtZD0C9GtMlD3ceoGmcyWLalCinJmdVH1+kkEjWQC9elEWjBTWBDYXjGtaGiTM97dvuCyClzY"
+     "iv": "bYE2n6bfC83RI3nz",
+     "ct": "owZ2KKOcEvRpZ/j/B/tWPYR8Q4j5P4AFnA0ocAlHOolq1fsyFd8tjtSXmJpCJkyG3B5Mk+g4LDSit6grf2Aw"
     }
    }
   ],
@@ -182,8 +182,8 @@
     "orderDate": "2026-05-27",
     "kind": "partial return",
     "secret": {
-     "iv": "AVm3oIktjNiO3Xq/",
-     "ct": "e32sfFujkdzRaFGvjGiK39U1I8TM0Pv1aEw7G/z2fsyagUJBApcyrB36zDcLV/7LpAmI41m6XwcppQ=="
+     "iv": "y8PmXYzPfM5bblNR",
+     "ct": "o8wQsRMAGAMUJiyTImLPZW6leeGl+Pb+LDz4UG+7rYynsbQ2JtPe6P3qLwkSIWDBv0d5CfOxzpR3JQ=="
     }
    }
   ],
@@ -196,8 +196,8 @@
     "orderDate": "2026-06-06",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "eDflnPW+Sq7I8i8c",
-     "ct": "M2jCA9si3QorEVouqXs0TzpLY3mfp4yZJsm+xm8Lp6+uswpdqXcVck7SKsj0SQS2/HuDPGpK5wePxG/cy3hW46KYBPOQ"
+     "iv": "pOJH4hPmTUIOg7tS",
+     "ct": "yRyVDh6jG3FNkO+5MYZqWBpAJhMKOIvzjqVOjEEULauGzscVmKcETMVnvvkY4s6clWvJur9tdzufI4dB6QbR2vlhQa+b"
     }
    }
   ],
@@ -210,8 +210,8 @@
     "orderDate": "2026-06-20",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "J3rb1mcj9RDDAoy7",
-     "ct": "SubxxgLYN1Kr/l21N/6k+0jcaKcAaT4EPod6tdirga+bAgS42cikiBBZTkLQbQlVMCd1Ladzhvby4hToDxLA0DI="
+     "iv": "DQX/nBPNaBw8J2yP",
+     "ct": "SlIzpHzE7EkrGtyi1+Y73HCWVHAvklwDuamHIr0QcinRV30LVoVBYjOjqsQJhvgkd7NDklxxlpt0pgdVffD9K/o="
     }
    }
   ],
@@ -224,8 +224,8 @@
     "orderDate": "2026-07-16",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "teWsgBQfW3El4cmK",
-     "ct": "H7fT6JVzWx+MS8zwxmpOX7LT5jquha0oP6/H0CnZrUFToViM+XN+cjRcyJ6N4yv0MhQUoU0LseMNwUIPzLIH3vD0xw=="
+     "iv": "gBJjlNIJuvc6u1lN",
+     "ct": "oo2CAosSeThjY0/0vnZsS0qICvgB6vpk++2XFuRalETzh+wBdQV4wqO9xD9NwV5V1gWojrPzopXv8Y1CVmnOSsOq9A=="
     }
    },
    {
@@ -236,8 +236,8 @@
     "orderDate": "2026-07-18",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "IszKEMEsEH3oGoSA",
-     "ct": "zl+CUMJJOvv+tzkMp2W6DT0H6Q54shBIbfj/SE6fuL5JnL+KaxwRCPO34ZhA2mizt8q8S2pMsa/lmA=="
+     "iv": "5rS0V+bArTqhQY8x",
+     "ct": "zhfc87iRcQ+cMf5OeXcJdXWykwLtPIc0SZ/8ezROFIU8JNB7kgIf5WtUxdipYsGgHfZ1CqoR/qcLDQ=="
     }
    }
   ],
@@ -250,8 +250,8 @@
     "orderDate": "2026-07-21",
     "kind": "partial return",
     "secret": {
-     "iv": "4cdR273KJRfw9K+l",
-     "ct": "QNFnYv0eLCObtklddBwAg5ZUK9F6AvBYqrKGnms3uHr+4sElfx+VojKQMy6P/QOnGVr2ssxVIhxCLn5OHWPWc/1FzQ=="
+     "iv": "8hCa4BCLr+ULcyWJ",
+     "ct": "VOYT7YsC5pn+kb3KGlJXEGXKbxQhifleaTdWn1t6yXiDhP27r4f3b3Dh+6sTU09Tv53ipnf2u9t0fFuv9Juq9P4Xpg=="
     }
    },
    {
@@ -262,8 +262,8 @@
     "orderDate": "2026-07-22",
     "kind": "partial return",
     "secret": {
-     "iv": "sa7YKVZdqJiSQR08",
-     "ct": "S0WW9uPl2xC5X61QGnYU1HRatyWUd/E0kX827rZ6jUKjiaA/uA+Eglcxni5Ks160DNCqtnOxeYdCiyxaHxs="
+     "iv": "xo0AeVmrh1DJhazv",
+     "ct": "GDUjWLSw2hZZWjM/f4WHtZ3qPP1kUQxaVNL3RNc63/GzrY0srziCl2cLnIkttbY7LMO3q3jq8wvd57jZ2XE="
     }
    },
    {
@@ -274,8 +274,8 @@
     "orderDate": "2026-07-23",
     "kind": "partial return",
     "secret": {
-     "iv": "gcAOjPrq84wd/7Di",
-     "ct": "24SA9TnEBecsoLztu9vqRk6ynvbuOF4djgRa5HKQPbXerzSWhyIz+GMruBwsdbSzdApaaUiq0Vc="
+     "iv": "1Nfa/zdcZjbJazBH",
+     "ct": "EsFEG4oHpxbMancxT7OC16wPs3ccJcLBSfVouUeN7ScBayxUFvOBF4gTNPLyTrvHb9xsgZ/NCXA="
     }
    },
    {
@@ -286,8 +286,8 @@
     "orderDate": "2026-07-22",
     "kind": "partial return",
     "secret": {
-     "iv": "z74WT3UqXpDQc+k8",
-     "ct": "yeRz7MgSQhrZoTMtrNnCyH/39paS0r+X2zv4i0KUrGAnGCXBoesPSlvLe8zb56yMpAN+lbTiIW0cJVZyl5Mr+0Q="
+     "iv": "ylgbAck9ofeE83kd",
+     "ct": "MGjIpG/cdCenkt7KwojJ2hQ1EOYSCV1k5ORBaaL+j/bvdX9Bk1PSLDlc5aUkWj/wDEaNXRgFjlfe/8MqNL5NA0w="
     }
    }
   ],
@@ -300,8 +300,8 @@
     "orderDate": "2026-07-28",
     "kind": "partial return",
     "secret": {
-     "iv": "VKEYo/r3KaILOcC3",
-     "ct": "0Uqa24XknQYOCDrzn7bVhPm2gRDXQocLmGHMrwtREJpIKtlvqBjGgDdl4txKa09bQAMv1Yss8yNTEzzArhoQKOB5"
+     "iv": "9pTbKzHsvP4Js+sL",
+     "ct": "A37BT4qKVeMqQpq2b5kxdehwiAD3pFtX6emFYE3+BTjSxtTjWUfaUaPH5PbcEfaYiyFw4LgD1oQ5hIoxlOrOdS58"
     }
    },
    {
@@ -312,8 +312,8 @@
     "orderDate": "2026-08-03",
     "kind": "partial return",
     "secret": {
-     "iv": "Aj1q8eHp38ZGle/X",
-     "ct": "AlYTh/WvCfNTkfxUAIg57op3fvUrORHV9gvlNHRsz+dUKkv0FkORipBRSufqQK+MOklmby2agozx"
+     "iv": "Ifk2pl3KdEBCAsWE",
+     "ct": "V3OtINfhdK5QDbXTPFgQPzAPaMpijxMoRVWevf//82jukld++LxkrPKmLlLFq1VdwMZOvOsdmDqX"
     }
    },
    {
@@ -324,8 +324,8 @@
     "orderDate": "2026-08-03",
     "kind": "partial return",
     "secret": {
-     "iv": "GGlI/4q3ntpkMg7h",
-     "ct": "/Z0os98EWjkF/+t4iV1qKCQcz4D72QY3pB0qm+WoX87xTjkTx1iEVcEoSmjOi+VRrOYM/gG6nRlnN7BGvQ=="
+     "iv": "6noMiHKMbmF9px+C",
+     "ct": "KkTj6qv7taJsXQX/qfJ1Fxnu1F9q6MOklKlggKQAwcna6kUHFqg8+cqCkcvokl6+Ajlua/pdmZe9bvFEvw=="
     }
    },
    {
@@ -336,8 +336,8 @@
     "orderDate": "2026-07-30",
     "kind": "partial return",
     "secret": {
-     "iv": "gk80US+VPqtZ1I9u",
-     "ct": "ea0OL868I+EzMrYlp1bQbyj4VbCisZPlDrho2iZMaogSL+ktdxnCNAByPlZKxfYIav6jy0YQ15TC/Hjw"
+     "iv": "X99R/em71HlifqOf",
+     "ct": "rEvEKX3kROKvi4eRLG64DeDhuBjHREYYaAEyht2TvNk3CvoUxg1dkDTLAk9/vCEhYeJwo34FHfcjU+eO"
     }
    },
    {
@@ -348,8 +348,8 @@
     "orderDate": "2026-07-30",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "Q5u4Uwix/RxzBhbf",
-     "ct": "z1/J4n7KXBRoZ1OF1bXRoIDSrv/7W3RhXTRyTSFVyZdIeheofzya781k2X+g30hhzq0kvZIv5R8/"
+     "iv": "gcSzPvl1kUB+n1L8",
+     "ct": "Ev4J+LZ3xOrj97XgBtbi2j+amAdJ24ijPBrxhDQoB+piubH03jLbsfLDIJQzJyTCSsqx0Nm+awZ5"
     }
    },
    {
@@ -360,8 +360,8 @@
     "orderDate": "2026-08-03",
     "kind": "partial return",
     "secret": {
-     "iv": "9RM/uvTKQ4pvH57U",
-     "ct": "n0Twl6dr4fYDbC9fcL1N/wx4bfFcbcYnciUkmaHoA1Y3pEHjmzOmpNOhHUEnVude/ImlvdkgF4uATg=="
+     "iv": "LnEF5qsJhWIDkq7X",
+     "ct": "i0E8+OvH/ZLAHFIcj/dfBMcKAmkdrmHTsAj/hSnyioKTP++SdDt+gCY5hE002gXfk27urfWD2vECUA=="
     }
    }
   ],
@@ -375,8 +375,8 @@
     "orderDate": "2026-09-05",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "35Ng67KKXXLWsUPI",
-     "ct": "696mQnweT7WkKHjbbbuQTOD5YyLg17x7oWf2hWLDCgM29HvHn5joRQwYa81Lqsduzd5GjbcZUY4ZGw=="
+     "iv": "UzCFUgydpVbJRrj/",
+     "ct": "1akFoAdnUKYxBZRH8KHrhxKADxjMB1bDv6DN90kD0dmXNf+4dIDLNn3RZ2a87qR9XC+7d0WsOynaMw=="
     }
    },
    {
@@ -387,8 +387,8 @@
     "orderDate": "2026-09-06",
     "kind": "partial return",
     "secret": {
-     "iv": "63NqFvtmyoRSI8D5",
-     "ct": "4ZOYNLbHtMLWCts6ftGChCIqWjcGGWNCWs6LBGImCqEP0rUkT6xoUy1fXhnfOF9ccghKd/I/1qwd"
+     "iv": "Gh+L6Y0te6HCW56K",
+     "ct": "hNYoIftLoIqObmX3V5DQExnruX2+w5XHAEs6Z2nuJirQBYLrRuzZaYrQGUBoaWvwdNy9uLP9T+cA"
     }
    },
    {
@@ -399,8 +399,8 @@
     "orderDate": "2026-09-06",
     "kind": "partial return",
     "secret": {
-     "iv": "fWENw0nXWGm96lNW",
-     "ct": "XUuOk7RPdXFDCo+J3oBs2PiKMd2ELhbfA3odJcQXgpljUOzMWi10xUzxVu8O3IEALCz0amPN9R0+R7cLglCoXUEw4xk="
+     "iv": "0Sk3nCNNgrhgV24X",
+     "ct": "5J77eIWdysZeKw1pCsn0OYsk2Z/a9JnZjCt9FNNqQhC6sETMROsflrXrRhUoMyEsWPXB0uXGxhTl81EAA2ARmQuP97A="
     }
    },
    {
@@ -411,8 +411,8 @@
     "orderDate": "2026-09-06",
     "kind": "partial return",
     "secret": {
-     "iv": "Z1xeYcjl2fUsfCpB",
-     "ct": "FL/1vONYGMP9hLv2e6j5UQ+/qui7EFCmJj6glN64bCkiZNEIUhssEfOiNqe9KVMpyOBgACFVXT4v"
+     "iv": "Xc6SDQr95TRMI760",
+     "ct": "/leDZTaF+2BpuMuFBfcd6uugxR4XEhiKGBnSioxWLsSeKRbZ/zU0+yKEkIgMIe6Pk01KGF0z6XyO"
     }
    }
   ],
@@ -425,8 +425,8 @@
     "orderDate": "2026-10-02",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "OCe7dz5y+zl/rx/i",
-     "ct": "58Gv8NtdcUik4RH/Lz86U1lL3ZttzH7AsPsH6mS06Kxe4xUBh29DJsQoH8bAA6geSLQsnOow6XF1sQ=="
+     "iv": "WwogQQqhRtwmSzgr",
+     "ct": "Tnu2V5jHUokxkkn5XEmQ5D7p50WGbKyR1msjmLmoxFtzC5F3n6XhjfI6FRj9PlbG1nM0clJLDDaAfA=="
     }
    }
   ],
@@ -439,8 +439,8 @@
     "orderDate": "2026-10-17",
     "kind": "cancelled or returned in full",
     "secret": {
-     "iv": "JFMLLlLF0WudSqgR",
-     "ct": "MX9VHxOVmIk+JjzyX5ySFEdu9GksLrH2OmLxru+/3295iay5IWSs5rkaAmueEO7xqLN4DQ4z+2YD3Mx0n8+x0tORG+Lp"
+     "iv": "LgIzB9WvHFqHtrJT",
+     "ct": "uc9sAwA7gwoizlRfApe/4h6LNa6FX42U+qwKyfx1KLDU3Gc+KqBT4IFI4Ea1aFAU3b4t5ob+21X5Mo6Q2dIMilHpsqvj"
     }
    }
   ]
